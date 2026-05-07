@@ -8,11 +8,12 @@ Medlem er den som har meldt seg inn i og betalt for medlemskap i Vestfold Studen
 ## 2. Vilkår for medlemskap
 Medlemmer er til enhver tid underlagt, og skal holde seg oppdatert på og følge Selgers [styringsdokumenter](https://drive.google.com/drive/folders/1GA5AdwJjJ_whHRrr6cQ5FLDV7_6jLYcu?usp=sharing). Alle kjøp samt deltakelse på arrangementer i regi av Selger og i Selgers lokaler er underlagt Selgers [salgsvilkår](https://studentsamfunnet.no/vilkar/). Medlemskapet er personlig og kan kun benyttes av personen som kjøpte medlemskapet.
 
-Kun studenter ved følgende utdanningsinstitusjoner har rett til å tegne medlemskap:
+Kun studenter ved følgende utdanningsinstitusjoner har rett til å tegne fullverdig medlemskap:
 
-Universitetet i Sørøst-Norge (USN)
-Fagskolen Vestfold og Telemark
-Politihøgskolen i Stavanger
+* Universitetet i Sørøst-Norge (USN)
+* Fagskolen Vestfold og Telemark
+* Politihøgskolen i Stavanger
+
 Personer som ikke er studenter ved en av de ovennevnte utdanningsinstitusjonene kan tegne støttemedlemskap, dette gir ikke stemmerett på generalforsamlingen.
 
 Ved innmelding aksepteres Selgers [salgsvilkår](https://studentsamfunnet.no/vilkar/) og [personvernpolicy](https://studentsamfunnet.no/personvern/).
@@ -54,4 +55,5 @@ Klager rettes til Selger innen rimelig tid, og hovedsakelig innen 30 dager fra f
 Avtalen er underlagt norsk rett. Vestfold tingrett vedtas som rett verneting i alle saker.
 
 _Sist oppdatert: 7. mai 2026_
+
 _URL: [studentsamfunnet.no/medlemsvilkar](https://studentsamfunnet.no/medlemsvilkar)_
