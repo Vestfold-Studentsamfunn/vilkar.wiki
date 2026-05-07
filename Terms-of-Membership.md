@@ -33,8 +33,8 @@ Medlemsbevis og legitimasjon må fremvises i originalutgave for å være gyldig.
 
 Dersom et medlem utestenges fra arrangementer i henhold til Selgers [salgsvilkår](https://studentsamfunnet.no/vilkar/), kan dette medføre begrensning eller bortfall av medlemsfordeler, uten at dette gir rett til refusjon.
 
-## 5. Utestengelse
-I medhold av Selgers [styringsdokumenter](https://drive.google.com/drive/folders/1GA5AdwJjJ_whHRrr6cQ5FLDV7_6jLYcu?usp=sharing) kan hovedstyret utestenge medlemmer ved brudd på Selgers [salgsvilkår](https://studentsamfunnet.no/vilkar/), medlemsvilkår eller [styringsdokumenter](https://drive.google.com/drive/folders/1GA5AdwJjJ_whHRrr6cQ5FLDV7_6jLYcu?usp=sharing), midlertidig eller permanent. Utestengelser kan være fra et eller flere arrangementer, og/eller som medlem, både for inneværende og fremtidige medlemsperiode(r). Uansett årsak til utestengelse har ikke medlemmer rett på refusjon av medlemsavgiften og Selger kan ikke holdes ansvarlig for tap eller skade som følge av utestengelse.
+## 5. Kontakt og Innmelding
+Ved spørsmål om medlemskap, status på medlemskap, innmelding, og/eller utmelding kan Selger kontaktes på e-post ([post@studen](mailto:post@studentsamfunnet.no)[t](mailto:post@studentsamfunnet.no)[samfunnet.no](mailto:post@studentsamfunnet.no)). Registrerte medlemsopplysninger kan oppdateres gjennom medlemssystemet eller ved å kontakte Selger. Innmelding gjøres gjennom vårt [medlemssystem](https://member.studentsamfunnet.no/).
 
 ## 6. Utmelding
 Medlemmer kan melde seg ut ved å kontakte Selger på e-post ([post@studen](mailto:post@studentsamfunnet.no)[t](mailto:post@studentsamfunnet.no)[samfunnet.no](mailto:post@studentsamfunnet.no)). Ved utmeldelse avsluttes alle medlemsfordeler fra det tidspunktet utmeldelsen trer i kraft. Det gis ikke refusjon for allerede kjøpt medlemskap ved utmeldelse.
@@ -42,8 +42,8 @@ Medlemmer kan melde seg ut ved å kontakte Selger på e-post ([post@studen](mail
 ## 7. Annullering
 Ved brudd på Selgers [salgsvilkår](https://studentsamfunnet.no/vilkar/) og/eller medlemsvilkår kan medlemskapet annulleres av Selger. Dette gjelder blant annet men er ikke begrenset til videreformidling av medlemsfordeler eller billetter, skade på Selgers eiendom eller tjenester, eller annen opptreden som er til skade for Selger. Ved annullering i medhold av Selgers [salgsvilkår](https://studentsamfunnet.no/vilkar/) og/eller medlemsvilkår har ikke Kjøper rett på refusjon av medlemsavgiften og Selger kan ikke holdes ansvarlig for tap eller skade som følge av annulleringen.
 
-## 8. Kontakt og Innmelding
-Ved spørsmål om medlemskap, status på medlemskap, innmelding, og/eller utmelding kan Selger kontaktes på e-post ([post@studen](mailto:post@studentsamfunnet.no)[t](mailto:post@studentsamfunnet.no)[samfunnet.no](mailto:post@studentsamfunnet.no)). Registrerte medlemsopplysninger kan oppdateres gjennom medlemssystemet eller ved å kontakte Selger. Innmelding gjøres gjennom vårt [medlemssystem](https://member.studentsamfunnet.no/).
+## 8. Utestengelse
+I medhold av Selgers [styringsdokumenter](https://drive.google.com/drive/folders/1GA5AdwJjJ_whHRrr6cQ5FLDV7_6jLYcu?usp=sharing) kan hovedstyret utestenge medlemmer ved brudd på Selgers [salgsvilkår](https://studentsamfunnet.no/vilkar/), medlemsvilkår eller [styringsdokumenter](https://drive.google.com/drive/folders/1GA5AdwJjJ_whHRrr6cQ5FLDV7_6jLYcu?usp=sharing), midlertidig eller permanent. Utestengelser kan være fra et eller flere arrangementer, og/eller som medlem, både for inneværende og fremtidige medlemsperiode(r). Uansett årsak til utestengelse har ikke medlemmer rett på refusjon av medlemsavgiften og Selger kan ikke holdes ansvarlig for tap eller skade som følge av utestengelse.
 
 ## 9. Endring av vilkårene
 Selger kan til enhver endre disse vilkårene, og endringer trer i kraft 30 dager etter at de er offentliggjort for eksisterende medlemmer, og umiddelbart for nye medlemmer. Ved vesentlige endringer varsles eksisterende medlemmer via e-post og/eller annen digital kommunikasjon. Eksisterende medlemmer regnes som bundet av de nye vilkårene dersom de ikke avslutter sitt medlemskap innen de trer i kraft.
