@@ -139,12 +139,10 @@ Selger kan til enhver tid endre disse vilkårene. Kjøper er bundet av de vilkå
 ## 13. Konfliktløsning
 Klager rettes til Selger innen rimelig tid, og hovedsakelig innen 30 dager fra forholdet ble kjent for Kjøper. Klager kan sendes på e-post til [arbeidsutvalget@studentsamfunnet.no](mailto:arbeidsutvalget@studentsamfunnet.no).
 
-Partene skal forsøke å løse eventuelle tvister i minnelighet. Dersom dette ikke lykkes, kan Kjøper ta kontakt med Forbrukertilsynet for mekling. Forbrukertilsynet er tilgjengelig på telefon 23 00 600 eller [www.forbrukertilsynet.no](https://www.forbrukertilsynet.no/).
+Partene skal forsøke å løse eventuelle tvister i minnelighet. Dersom dette ikke lykkes, kan Kjøper ta kontakt med Forbrukertilsynet for mekling. Forbrukertilsynet er tilgjengelig på telefon 23 40 06 00 eller [www.forbrukertilsynet.no](https://www.forbrukertilsynet.no/).
 
 Europa-Kommisjonens klageportal kan også brukes hvis du ønsker å inngi en klage. Det er særlig relevant, hvis du er forbruker bosatt i et annet EU-land. Klagen inngis her: http://ec.europa.eu/odr.
 
 Avtalen er underlagt norsk rett. Vestfold tingrett vedtas som rett verneting i alle saker.
 
-_Sist oppdatert: 7. mai 2026_
-
-_URL: [studentsamfunnet.no/salgsvilkar](https://studentsamfunnet.no/salgsvilkar)_
+URL: [studentsamfunnet.no/salgsvilkar](https://studentsamfunnet.no/salgsvilkar) | Sist oppdatert: 7. mai 2026
