@@ -146,4 +146,5 @@ Europa-Kommisjonens klageportal kan også brukes hvis du ønsker å inngi en kla
 Avtalen er underlagt norsk rett. Vestfold tingrett vedtas som rett verneting i alle saker.
 
 _Sist oppdatert: 7. mai 2026_
+
 _URL: [studentsamfunnet.no/salgsvilkar](https://studentsamfunnet.no/salgsvilkar)_
