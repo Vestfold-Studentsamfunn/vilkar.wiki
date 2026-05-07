@@ -1,9 +1,11 @@
-# 1. Avtalen
+# Salgsvilkår for Vestfold Studentsamfunn
+
+## 1. Avtalen
 Avtalen består av disse salgsbetingelsene, opplysninger gitt i bestillingsløsningen og eventuelt særskilt avtalte vilkår. Ved eventuell motstrid mellom opplysningene, går det som særskilt er avtalt mellom partene foran, så fremt det ikke strider mot ufravikelig lovgivning.
 
 Avtalen vil i tillegg bli utfylt av relevante lovbestemmelser.
 
-# 2. Partene
+## 2. Partene
 Selger er Vestfold Studentsamfunn; Besøksadresse: [Raveien 201, 3184 Borre](https://maps.app.goo.gl/pXKRNwixPrCUQyNa9); Postadresse: Postboks 4, 3199 Borre; E-post: [post@studentsamfunnet.no](mailto:post@studentsamfunnet.no); Telefon: +47 31 00 90 85; Nettside: [studentsamfunnet.no](https://studentsamfunnet.no/); Foretaksregisteret: [NO 976 513 789 MVA](https://virksomhet.brreg.no/nb/oppslag/enheter/976513789), og betegnes i det følgende som Selger/Utleier.
 
 Kjøper er den som foretar bestillingen, og betegnes i det følgende som Kjøper.
@@ -12,12 +14,12 @@ Deltaker er den personen som billetten tilhører (som har sitt navn på billette
 
 Leietaker er den personen eller virksomheten som leier Studenthuset til et bestemt arrangement, og betegnes i det følgende som Leietaker.
 
-# 3. Avtaleinngåelse
+## 3. Avtaleinngåelse
 Avtalen er bindende for begge parter når Kjøper har sendt sin bestilling til Selger.
 
 Avtalen er likevel ikke bindende hvis det har forekommet skrive- eller tastefeil i tilbudet fra Selgeren i bestillingsløsningen i nettbutikken eller i kjøperens bestilling, og den annen part innså eller burde ha innsett at det forelå en slik feil.
 
-# 4. Betalingen
+## 4. Betalingen
 ### 4.1 Betaling
 Selger kan kreve betaling for tjenesten på det tidspunktet Kjøper har sendt sin bestilling til Selger.
 
@@ -34,7 +36,7 @@ Dersom reklamasjonen avgjøres i Selgers favør, og det kan dokumenteres at Kjø
 
 Dersom reklamasjonen avgjøres i Kjøpers favør, forbeholder Selger seg likevel retten til å trekke tilbake eller avslutte tilgangen til kjøpte tjenester uten refusjon. Dette gjelder særlig dersom reklamasjonen medfører at Selger ikke lenger har mottatt fullt oppgjør for det aktuelle kjøpet. Tjenester som ikke er betalt i sin helhet anses som ugyldige, og Kjøper kan i slike tilfeller miste tilgang uten rett til videre bruk eller erstatning. Dersom Kjøper har medvirket til, eller kan holdes helt eller delvis ansvarlig for forhold som førte til reklamasjonen – for eksempel ved kredittkortsvindel – kan Kjøper holdes økonomisk ansvarlig for det opprinnelige kjøpsbeløpet samt Selgers dokumenterte kostnader i forbindelse med reklamasjonen.
 
-# 5. Medlemskap
+## 5. Medlemskap
 Kjøp av medlemskap er underlagt Selgers [Medlemsvilkår](https://studentsamfunnet.no/medlemsvilkar/). Dersom du kjøper medlemskap hos Selger aksepterer du samtidig Selgers [Medlemsvilkår](https://studentsamfunnet.no/medlemsvilkar/).
 
 ### 5.1 Personlige fordeler og medlemsbevis
@@ -46,7 +48,7 @@ Ved kjøp med medlemsfordeler (f.eks. kjøp av billetter) regnes billettene som 
 ### 5.3 Angrerett
 Ved kjøp av medlemskap samtykker Kjøper til at levering av medlemsfordelene starter umiddelbart etter betaling. Kjøper erkjenner samtidig at angreretten bortfaller når levering starter, jf. [angrerettloven § 22 bokstav n.](https://lovdata.no/dokument/NL/lov/2014-06-20-27/KAPITTEL_6#shareModal)
 
-# 6. Billettkjøp
+## 6. Billettkjøp
 ### 6.1 Angrerett
 Kjøp av billetter til arrangementer, festivaler, osv. hos Selger er unntatt angreretten jf. [angrerettloven § 22 bokstav m.](https://lovdata.no/dokument/NL/lov/2014-06-20-27/KAPITTEL_6#shareModal) Dette gjelder alle billetter kjøpt hos Selger og det gis derfor ikke angrerett på disse.
 
@@ -84,14 +86,14 @@ Kjøper og/eller Deltaker kan holdes erstatningsansvarlig etter alminnelige erst
 ### 6.11 Avgift ved frafall
 Kjøper kan ved frafall fra enkelte arrangementer hvor dette er opplyst ved påmelding faktureres en avgift for frafall dersom frafall ikke meldes Selger senest 48 timer før arrangementet, enten gjennom billettplattformen eller på e-post til [post@studentsamfunnet.no](mailto:post@studentsamfunnet.no). Dette gjelder likevel ikke dersom frafall skyldes dokumenterte særlige forhold utenfor Kjøpers kontroll (f.eks. sykdom med legeerklæring), men Kjøper må i så fall kontakte Selger uten ugrunnet opphold på e-post til [post@studentsamfunnet.no](mailto:post@studentsamfunnet.no) med en begrunnelse og dokumentasjon.
 
-# 7. Varekjøp
+## 7. Varekjøp
 ### 7.1 Nettsalg av fysiske varer
 Ved digitalt kjøp av fysiske varer fra Selger, for eksempel som tillegg ved påmelding, registrering, bestilling, osv. gis angrerett dersom dette er pålagt av lov. Dersom kjøpet ikke er dekket av angreretten, f.eks. ved kjøp av varer som tilpasses ved bestilling, vil dette informeres om ved salg og kjøpet vil da være bindende og ikke være dekket av angreretten.
 
 ### 7.2 Salg på salgssted av fysiske varer
 Ved fysisk kjøp av fysiske varer fra Selger gis det ikke angrerett og kjøpet regnes som bindende når det er gjennomført.
 
-# 8. Leie
+## 8. Leie
 ### 8.1 Studenthuset Vestfold
 Det er mulig å sende en forespørsel om å leie Studenthuset Vestfold ([Raveien 201, 3184 Borre](https://maps.app.goo.gl/pXKRNwixPrCUQyNa9)) gjennom Utleiers [bookingskjema](https://studentsamfunnet.no/booking/). Etter mottatt bookingskjema gjøres endelig avtale om leie mellom Utleier og Leietaker, og en avtale om leie må undertegnes av Leietaker. Leietaker plikter å følge alle vilkårene i leieavtalen samt alle vilkårene i disse vilkårene.
 
@@ -116,25 +118,25 @@ Det er forbudt å tillate eller ha med medbrakt alkoholholdig drikke under arran
 ### 8.8 Vakthold
 Utleier kan pålegge Leietaker å ha vakthold under arrangementer, og bestemme om Leietaker skal benytte egne vakter eller om Utleier skal stille med vakthold basert på Utleiers vurdering av arrangementets risiko, natur, tidspunkt, osv. Leietaker plikter å betale alle kostnader for vakthold under arrangementet.
 
-# 9. Fakturabetaling
+## 9. Fakturabetaling
 Ved betaling med faktura sendes en faktura til Kunden fra Selgers fakturasystem. Standard betalingsvilkår er 14 dager netto for privatpersoner og 30 dager netto for bedrifter, med mindre annet er avtalt. Metode for utsending av faktura baseres på Kjøpers valg ved bestilling (dersom valg er tilgjengelig) og mulige fakturametoder. Selger kan sende faktura på en annen enn valgt måte dersom valgt måte ikke er mulig.
 
 Ved forsinket betaling kan det påløpe purregebyr, forsinkelsesrenter og eventuelle inkassokostnader i henhold til inkassoloven og forsinkelsesrenteloven. Ubetalte krav kan inndrives gjennom inkasso eller egeninkasso. Kjøper samtykker til å motta digitale betalingspåminnelser og purringer per e-post. Dersom Selger mangler nødvendige opplysninger for fakturering og/eller inndrivelse samtykker Kjøper til at Selger henter disse fra offentlige registre (f.eks. folkeregisteret).
 
 Selger forbeholder seg retten til å foreta en kredittsjekk av Kjøper før faktura tilbys som betalingsmetode. Dersom kredittsjekken gir grunnlag for det, kan fakturabetaling avslås og bestillingen kanselleres. Dersom Kjøper er en privatperson vil dette bli særskilt opplyst om ved bestilling. Dersom en faktura forfaller uten betaling, kan Selger foreta en kredittsjekk for å vurdere muligheten for inndrivelse.
 
-# 10. Force majeure
+## 10. Force majeure
 Selger er ikke ansvarlig for manglende oppfyllelse av sine forpliktelser dersom dette skyldes forhold utenfor Selgers kontroll, og som Selger med rimelighet ikke kunne forutse eller unngå. Dette inkluderer, men er ikke begrenset til, krig, naturkatastrofer, pandemier, brann, streik, myndighetspålegg, strømbrudd, eller andre ekstraordinære hendelser som gjør gjennomføring av arrangement umulig eller urimelig byrdefull.
 
 Dersom et arrangement må avlyses som følge av force majeure, har Kjøper rett på refusjon av billettprisen. Refusjon gjelder kun direkte betalte billetter og omfatter ikke indirekte kostnader som reise eller overnatting.
 
-# 11. Personvern
+## 11. Personvern
 Alle avtaler og bruk av tjenester levert av Selger er underlagt Selgers [Personvernpolicy](https://studentsamfunnet.no/personvern/). Ved å akseptere disse vilkårene aksepteres samtidig Selgers [Personvernpolicy](https://studentsamfunnet.no/personvern/).
 
-# 12. Endring
-Selger kan til enhver tid endre disse vilkårene. Kjøper er bundet av de vilkårene som var gjeldende når kjøpet ble gjennomført. Dersom det foreligger et løpende avtaleforhold (f.eks. medlemskap) blir Kjøper likevel bundet av de nye vilkårene 30 dager etter endringen fant sted. Dersom Kjøper sier seg uenig i de oppdaterte vilkårene må Kjøper kontakte Selger innen 30 dager for å avslutte avtaleforholdet, og det gis i så fall ikke refusjon for allerede benyttede tjenester, men fremtidige tjenester kanselleres uten kostnad. Kjøper blir varslet om vesentlige relevante endringer via e-post dersom mulig.
+## 12. Endring
+Selger kan til enhver tid endre disse vilkårene. Kjøper er bundet av de vilkårene som var gjeldende når kjøpet ble gjennomført. Dersom det foreligger et løpende avtaleforhold (f.eks. medlemskap) blir Kjøper likevel bundet av de nye vilkårene 30 dager etter endringen fant sted. Dersom Kjøper sier seg uenig i de oppdaterte vilkårene må Kjøper kontakte Selger innen 30 dager for å avslutte avtaleforholdet, og det gis i så fall ikke refusjon for allerede benyttede tjenester, men fremtidige tjenester kanselleres uten kostnad. Kjøper blir varslet om vesentlige endringer via e-post dersom mulig.
 
-# 13. Konfliktløsning
+## 13. Konfliktløsning
 Klager rettes til Selger innen rimelig tid, og hovedsakelig innen 30 dager fra forholdet ble kjent for Kjøper. Klager kan sendes på e-post til [arbeidsutvalget@studentsamfunnet.no](mailto:arbeidsutvalget@studentsamfunnet.no).
 
 Partene skal forsøke å løse eventuelle tvister i minnelighet. Dersom dette ikke lykkes, kan Kjøper ta kontakt med Forbrukertilsynet for mekling. Forbrukertilsynet er tilgjengelig på telefon 23 00 600 eller [www.forbrukertilsynet.no](https://www.forbrukertilsynet.no/).
