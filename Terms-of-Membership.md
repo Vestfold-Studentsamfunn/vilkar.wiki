@@ -54,6 +54,4 @@ Klager rettes til Selger innen rimelig tid, og hovedsakelig innen 30 dager fra f
 
 Avtalen er underlagt norsk rett. Vestfold tingrett vedtas som rett verneting i alle saker.
 
-_Sist oppdatert: 7. mai 2026_
-
-_URL: [studentsamfunnet.no/medlemsvilkar](https://studentsamfunnet.no/medlemsvilkar)_
+Sist oppdatert: 4. juni 2026 | URL: [studentsamfunnet.no/medlemsvilkar](https://studentsamfunnet.no/medlemsvilkar)
