@@ -88,7 +88,7 @@ Kjøper kan ved frafall fra enkelte arrangementer hvor dette er opplyst ved påm
 
 ## 7. Varekjøp
 ### 7.1 Nettsalg av fysiske varer
-Ved digitalt kjøp av fysiske varer fra Selger, for eksempel som tillegg ved påmelding, registrering, bestilling, osv. gis angrerett dersom dette er pålagt av lov. Dersom kjøpet ikke er dekket av angreretten, f.eks. ved kjøp av varer som tilpasses ved bestilling, vil dette informeres om ved salg og kjøpet vil da være bindende og ikke være dekket av angreretten.
+Ved digitalt kjøp av fysiske varer fra Selger, for eksempel som tillegg ved påmelding, registrering, bestilling, osv. gis angrerett dersom dette er pålagt av lov. Dersom kjøper er en forbruker vil det alltid angis ved salg om kjøper har angrerett eller ikke. Næringsdrivende har ikke angrerett.
 
 ### 7.2 Salg på salgssted av fysiske varer
 Ved fysisk kjøp av fysiske varer fra Selger gis det ikke angrerett og kjøpet regnes som bindende når det er gjennomført.
@@ -104,7 +104,7 @@ Leietaker får et pristilbud når det inngår en leieavtale og betaling skjer ve
 Avbestilling skal sendes til [post@studentsamfunnet.no](mailto:post@studentsamfunnet.no). Ved avbestilling under 1 uke før start på leieperioden må Leietaker betale et avbestillingsgebyr på 1 000 kroner eks. MVA. Ved avbestilling under 72 timer fra start på leieperioden må Leietaker betale full leie.
 
 ### 8.4 Rydding og vasking
-Leietaker plikter å rydde å vaske innen utgangen av leieperioden. Dersom Leietaker ikke har ryddet eller vasket tilstrekkelig faktureres Leietaker for alt ekstra arbeid Utleier har hatt med rydding og vasking, enten selv eller for å overlate dette til en tredjepart, med tillegg av MVA.
+Leietaker plikter å rydde og vaske innen utgangen av leieperioden. Dersom Leietaker ikke har ryddet eller vasket tilstrekkelig faktureres Leietaker for alt ekstra arbeid Utleier har hatt med rydding og vasking, enten selv eller for å overlate dette til en tredjepart, med tillegg av MVA.
 
 ### 8.5 Ansvar
 Leietaker står ansvarlig for alle skader og øvrige uønskede hendelser under deres arrangementer. Skader på Utleiers eiendom vil faktureres Leietaker, og denne summen kan inkludere alle kostnader for utbedring av skader, skadens direkte verdi, og økonomiske konsekvenser skaden har for Utleier, med tillegg av MVA.
