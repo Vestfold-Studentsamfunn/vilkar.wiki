@@ -95,6 +95,4 @@ Vi bruker informasjonskapsler for å forbedre brukeropplevelsen på nettsiden. D
 ## 8. Endringer i personvernpolicyen
 Personvernpolicyen kan oppdateres ved behov. Oppdateringer publiseres på vår nettside og trer i kraft umiddelbart. Ved vesentlige endringer vil vi informere deg via e-post dersom vi har den lagret.
 
-_Sist oppdatert: 7. mai 2026_
-
-_URL: [studentsamfunnet.no/personvern](https://studentsamfunnet.no/personvern)_
+URL: [studentsamfunnet.no/personvern](https://studentsamfunnet.no/personvern) | Sist oppdatert: 4. juni 2026
