@@ -12,19 +12,19 @@ Kun studenter ved følgende utdanningsinstitusjoner har rett til å tegne fullve
 
 * Universitetet i Sørøst-Norge (USN)
 * Fagskolen Vestfold og Telemark
-* Politihøgskolen i Stavanger
+* Politihøgskolen i Stavern
 
 Personer som ikke er studenter ved en av de ovennevnte utdanningsinstitusjonene kan tegne støttemedlemskap, dette gir ikke stemmerett på generalforsamlingen.
 
 Ved innmelding aksepteres Selgers [salgsvilkår](https://studentsamfunnet.no/vilkar/) og [personvernpolicy](https://studentsamfunnet.no/personvern/).
 
 ## 3. Varighet og Priser
-Medlemskap kan kjøpes for inneværende semester eller inneværende studieår, for hvilke priser, periode og varighet spesifiseres ved salg. Gjeldende priser for medlemskap settes årlig av generalforsamlingen. Medlemskap for høstsemesteret varer f.o.m. 01. juli t.o.m. 31. desember, og medlemskap for vårsemesteret varer f.o.m. 01. januar t.o.m. 31. juni. Selger forbeholder seg retten til å justere priser årlig eller ved behov etter generalforsamlingens vedtak.
+Medlemskap kan kjøpes for inneværende semester eller inneværende studieår, for hvilke priser, periode og varighet spesifiseres ved salg. Medlemskap for høstsemesteret varer f.o.m. 1. juli t.o.m. 31. desember, og medlemskap for vårsemesteret varer f.o.m. 1. januar t.o.m. 30. juni. Gjeldende priser for medlemskap settes årlig av generalforsamlingen og selger forbeholder seg retten til å justere priser årlig eller ved behov etter generalforsamlingens vedtak.
 
 Ved kjøp av medlemskap samtykker Kjøper til at levering av medlemsfordelene starter umiddelbart etter betaling. Kjøper erkjenner samtidig at angreretten bortfaller når levering starter, jf. angrerettloven § 22 bokstav n.
 
 ## 4. Medlemsfordeler
-Medlemsfordeler fastsettes og kan endres løpende av Selger, også i løpet av en medlemsperiode, uten forhåndsvarsel. Oversikt over gjeldende fordeler publiseres på Selgers [nettside](https://studentsamfunnet.no/). Medlemsfordeler er ikke gyldig før betaling er mottatt og bekreftet av Selger.
+Medlemsfordeler fastsettes og kan endres løpende av Selger. Selger kan foreta mindre endringer av medlemsfordeler under medlemsperioden som trer i kraft umiddelbart. Vesentlige endringer trer først i kraft ved overgang til neste medlemsperiode. Oversikt over gjeldende fordeler publiseres på Selgers [nettside](https://studentsamfunnet.no/). Medlemsfordeler er ikke gyldig før betaling er mottatt og bekreftet av Selger.
 
 Medlemsfordeler kan kun benyttes ved fremvisning av [gyldig medlemsbevis](https://studentsamfunnet.no/legitimasjon/). Medlemsbeviset må inneholde en strekkode eller QR-kode for verifisering av medlemskap. Du finner listen med godkjente medlemsbevis [her](https://studentsamfunnet.no/legitimasjon/). Selger forbeholder retten til å gjøre løpende endringer av godkjente medlemsbevis.
 
@@ -35,10 +35,10 @@ Medlemsbevis og legitimasjon må fremvises i originalutgave for å være gyldig.
 Dersom et medlem utestenges fra arrangementer i henhold til Selgers [salgsvilkår](https://studentsamfunnet.no/vilkar/), kan dette medføre begrensning eller bortfall av medlemsfordeler, uten at dette gir rett til refusjon.
 
 ## 5. Kontakt og Innmelding
-Ved spørsmål om medlemskap, status på medlemskap, innmelding, og/eller utmelding kan Selger kontaktes på e-post ([post@studen](mailto:post@studentsamfunnet.no)[t](mailto:post@studentsamfunnet.no)[samfunnet.no](mailto:post@studentsamfunnet.no)). Registrerte medlemsopplysninger kan oppdateres gjennom medlemssystemet eller ved å kontakte Selger. Innmelding gjøres gjennom vårt [medlemssystem](https://member.studentsamfunnet.no/).
+Ved spørsmål om medlemskap, status på medlemskap, innmelding, og/eller utmelding kan Selger kontaktes på e-post ([post@studentsamfunnet.no](mailto:post@studentsamfunnet.no)). Registrerte medlemsopplysninger kan oppdateres gjennom medlemssystemet eller ved å kontakte Selger. Innmelding gjøres gjennom vårt [medlemssystem](https://member.studentsamfunnet.no/).
 
 ## 6. Utmelding
-Medlemmer kan melde seg ut ved å kontakte Selger på e-post ([post@studen](mailto:post@studentsamfunnet.no)[t](mailto:post@studentsamfunnet.no)[samfunnet.no](mailto:post@studentsamfunnet.no)). Ved utmeldelse avsluttes alle medlemsfordeler fra det tidspunktet utmeldelsen trer i kraft. Det gis ikke refusjon for allerede kjøpt medlemskap ved utmeldelse.
+Medlemmer kan melde seg ut ved å kontakte Selger på e-post ([post@studentsamfunnet.no](mailto:post@studentsamfunnet.no)). Ved utmeldelse avsluttes alle medlemsfordeler fra det tidspunktet utmeldelsen trer i kraft. Det gis ikke refusjon for allerede kjøpt medlemskap ved utmeldelse.
 
 ## 7. Annullering
 Ved brudd på Selgers [salgsvilkår](https://studentsamfunnet.no/vilkar/) og/eller medlemsvilkår kan medlemskapet annulleres av Selger. Dette gjelder blant annet men er ikke begrenset til videreformidling av medlemsfordeler eller billetter, skade på Selgers eiendom eller tjenester, eller annen opptreden som er til skade for Selger. Ved annullering i medhold av Selgers [salgsvilkår](https://studentsamfunnet.no/vilkar/) og/eller medlemsvilkår har ikke Kjøper rett på refusjon av medlemsavgiften og Selger kan ikke holdes ansvarlig for tap eller skade som følge av annulleringen.
