@@ -25,6 +25,7 @@ Vi samler inn følgende typer informasjon:
 * Fakultet
 * Betalingsinformasjon
 * Informasjon om medlemskap og kjøpte produkter
+* Øvrig informasjon oppgitt av kjøper
 
 **b) Ved billettkjøp (via Billetto):**
 
@@ -37,6 +38,7 @@ Vi samler inn følgende typer informasjon:
 * Betalingsinformasjon
 * Informasjon om hvilke arrangementer du har kjøpt billetter til
 * Informasjon om deltakelse på arrangementer
+* Øvrig informasjon oppgitt av kjøper
 
 **c) Ved bruk av våre nettsider og tjenester:**
 
