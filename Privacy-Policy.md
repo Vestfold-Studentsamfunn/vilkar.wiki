@@ -25,6 +25,7 @@ Vi samler inn følgende typer informasjon:
 * Fakultet
 * Betalingsinformasjon
 * Informasjon om medlemskap og kjøpte produkter
+* Informasjon om bruk av medlemssystem
 * Øvrig informasjon oppgitt av kjøper
 
 **b) Ved billettkjøp (via Billetto):**
@@ -63,12 +64,14 @@ Vi bruker personopplysningene til følgende formål:
 ## 4. Tredjeparter og databehandlere
 Vi deler kun personopplysninger med pålitelige tredjeparter når det er nødvendig for å levere våre tjenester, for eksempel:
 
-* **Vipps MobilePay**: Betalingstjeneste for medlemskap
-* **Billetto**: Billettsalg for arrangementer
-* **Google**: E-post tjeneste for utsendelse av viktig informasjon til medlemmer
-* **Cloudflare**: Tjeneste for optimalisering og beskyttelse av nettsider
-* **Tripletex**: Opprettelse og behandling av kundeforhold, fakturaer, og informasjon om kjøp, osv.
-* **Hostinger**: Leverandør av server for drift av nettside
+* Tripletex: Opprettelse og behandling av kundeforhold, fakturaer, og informasjon om kjøp, osv.
+* Cloudflare: Tjeneste for optimalisering og beskyttelse av nettsider
+* Hostinger: Leverandør av server for drift av nettside
+* Google: E-post tjeneste for utsendelse av viktig informasjon til medlemmer
+* Kustom: Betalingsplattform for medlemssystem
+* Billetto: Billettsalg for arrangementer
+* Stripe: Betalingstjeneste (PSP)
+* Vipps MobilePay: Betalingstjeneste (PSP)
 
 Alle tredjeparter er underlagt databehandleravtaler og forpliktet til å beskytte dine personopplysninger.
 
@@ -97,4 +100,4 @@ Vi bruker informasjonskapsler for å forbedre brukeropplevelsen på nettsiden. D
 ## 8. Endringer i personvernpolicyen
 Personvernpolicyen kan oppdateres ved behov. Oppdateringer publiseres på vår nettside og trer i kraft umiddelbart. Ved vesentlige endringer vil vi informere deg via e-post dersom vi har den lagret.
 
-URL: [studentsamfunnet.no/personvern](https://studentsamfunnet.no/personvern) | Sist oppdatert: 4. juni 2026
+URL: [studentsamfunnet.no/personvern](https://studentsamfunnet.no/personvern) | Sist oppdatert: 17. juni 2026
