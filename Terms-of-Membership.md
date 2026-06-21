@@ -18,6 +18,8 @@ Personer som ikke er studenter ved en av de ovennevnte utdanningsinstitusjonene 
 
 Ved innmelding aksepteres Selgers [salgsvilkår](https://studentsamfunnet.no/vilkar/) og [personvernpolicy](https://studentsamfunnet.no/personvern/).
 
+Skulle enkelte bestemmelser i disse vilkårene være i strid med ufravikelig lovgivning, viker disse for den aktuelle loven. Dette berører ikke gyldigheten av de øvrige vilkårene.
+
 ## 3. Varighet og Priser
 Medlemskap kan kjøpes for inneværende semester eller inneværende studieår, for hvilke priser, periode og varighet spesifiseres ved salg. Medlemskap for høstsemesteret varer f.o.m. 1. juli t.o.m. 31. desember, og medlemskap for vårsemesteret varer f.o.m. 1. januar t.o.m. 30. juni. Gjeldende priser for medlemskap settes årlig av generalforsamlingen og selger forbeholder seg retten til å justere priser årlig eller ved behov etter generalforsamlingens vedtak.
 
