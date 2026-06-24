@@ -64,12 +64,11 @@ Vi bruker personopplysningene til følgende formål:
 ## 4. Tredjeparter og databehandlere
 Vi deler kun personopplysninger med pålitelige tredjeparter når det er nødvendig for å levere våre tjenester, for eksempel:
 
-* Tripletex: Opprettelse og behandling av kundeforhold, fakturaer, og informasjon om kjøp, osv.
-* Cloudflare: Tjeneste for optimalisering og beskyttelse av nettsider
-* Hostinger: Leverandør av server for drift av nettside
-* Google: E-post tjeneste for utsendelse av viktig informasjon til medlemmer
-* Kustom: Betalingsplattform for medlemssystem
-* Billetto: Billettsalg for arrangementer
+* Cloudflare: Beskyttelse av nettsider
+* Hostinger: Webserver
+* Google: E-post- og lagringstjeneste
+* Kustom: Betalingsplattform
+* Billetto: Billettsalg
 * Stripe: Betalingstjeneste (PSP)
 * Vipps MobilePay: Betalingstjeneste (PSP)
 
@@ -100,4 +99,4 @@ Vi bruker informasjonskapsler for å forbedre brukeropplevelsen på nettsiden. D
 ## 8. Endringer i personvernpolicyen
 Personvernpolicyen kan oppdateres ved behov. Oppdateringer publiseres på vår nettside og trer i kraft umiddelbart. Ved vesentlige endringer vil vi informere deg via e-post dersom vi har den lagret.
 
-URL: [studentsamfunnet.no/personvern](https://studentsamfunnet.no/personvern) | Sist oppdatert: 17. juni 2026
+URL: [studentsamfunnet.no/personvern](https://studentsamfunnet.no/personvern) | Sist oppdatert: 24. juni 2026
