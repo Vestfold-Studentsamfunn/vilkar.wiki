@@ -1,9 +1,9 @@
 # Salgsvilkår for Vestfold Studentsamfunn
 
 ## 1. Avtalen
-Avtalen består av disse salgsbetingelsene, opplysninger gitt i bestillingsløsningen og eventuelt særskilt avtalte vilkår. Ved eventuell motstrid mellom opplysningene, går det som særskilt er avtalt mellom partene foran, så fremt det ikke strider mot ufravikelig lovgivning.
+Avtalen består av disse salgsbetingelsene, opplysninger gitt i bestillingsløsningen, eventuelle særskilt avtalte vilkår, samt andre vilkår kjøperen har samtykket til. Ved eventuell motstrid har særskilt avtalte vilkår forrang fremfor disse salgsbetingelsene, som igjen har forrang fremfor andre vilkår kjøperen har samtykket til.
 
-Avtalen vil i tillegg bli utfylt av relevante lovbestemmelser. Skulle enkelte bestemmelser i disse vilkårene være i strid med ufravikelig lovgivning, viker disse for den aktuelle loven. Dette berører ikke gyldigheten av de øvrige vilkårene.
+Avtalen vil i tillegg bli utfylt av relevante lovbestemmelser. Skulle enkelte bestemmelser i avtalen være i strid med ufravikelig lovgivning, viker disse for den aktuelle loven. Dette berører ikke gyldigheten av avtalens øvrige vilkår.
 
 ## 2. Partene
 Selger er Vestfold Studentsamfunn; Besøksadresse: [Raveien 201, 3184 Borre](https://maps.app.goo.gl/pXKRNwixPrCUQyNa9); Postadresse: Postboks 4, 3199 Borre; E-post: [post@studentsamfunnet.no](mailto:post@studentsamfunnet.no); Telefon: +47 31 00 90 85; Nettside: [studentsamfunnet.no](https://studentsamfunnet.no/); Foretaksregisteret: [NO 976 513 789 MVA](https://virksomhet.brreg.no/nb/oppslag/enheter/976513789), og betegnes i det følgende som Selger/Utleier.
@@ -63,7 +63,7 @@ Krav om refusjon må inneholde navn på Kjøper, plattform billetten ble kjøpt 
 Alle billettkjøp hos Selger er personlige og registreres på navn, og billetter kan ikke overdras, selges eller deles uten skriftlig samtykke fra Selger i forkant av arrangementet. Billetter må til enhver tid kunne fremvises Selger sammen med [gyldig legitimasjon](https://studentsamfunnet.no/legitimasjon/) for å være gyldig. Selger kan ikke holdes ansvarlig for skader som følge av brudd på disse vilkårene, f.eks. ved videresalg i strid med disse vilkårene.
 
 ### 6.4 Lovlig videresalg
-Kjøper kan kun videreselge billetten med skriftlig godkjenning fra Selger. Dersom Kjøper ønsker godkjenning for videresalg kan Selger kontaktes på e-post til [post@studentsamfunnet.no](mailto:post@studentsamfunnet.no), manglende svar fra Selger anses som avslag. Dersom Kjøper får tillatelse til å videreselge billetten må Kjøper informere Selger om den nye eieren i ettertid, og salgsprisen ikke overstige den opprinnelige billettprisen Kjøper betalte til Selger (jf. Lov om forbud mot prispåslag ved videresalg av billetter til kultur- og idrettsarrangementer).
+Kjøper kan kun videreselge billetten med skriftlig godkjenning fra Selger. Dersom Kjøper ønsker godkjenning for videresalg kan Selger kontaktes på e-post til [post@studentsamfunnet.no](mailto:post@studentsamfunnet.no), manglende svar fra Selger anses som avslag. Dersom Kjøper får tillatelse til å videreselge billetten må Kjøper informere Selger om den nye eieren i ettertid, og salgsprisen ikke overstige den opprinnelige billettprisen Kjøper betalte til Selger (jf. [svartebørsloven](https://lovdata.no/dokument/NL/lov/2007-06-29-86)).
 
 ### 6.5 Gyldighet
 Billetten er gyldig for å gi en person adgang til arrangementet som er oppgitt ved bestilling mot at billetten fremvises Selger. Kjøper er selv ansvarlig for at ingen andre får tilgang til eller benytter billetten, og kan ikke bruke en billett som er brukt av en annen person.
@@ -143,4 +143,4 @@ Partene skal forsøke å løse eventuelle tvister i minnelighet. Dersom dette ik
 
 Avtalen er underlagt norsk lov. Vestfold tingrett vedtas som rett verneting i alle saker.
 
-URL: [studentsamfunnet.no/salgsvilkar](https://studentsamfunnet.no/salgsvilkar) | Sist oppdatert: 21. juni 2026
+URL: [studentsamfunnet.no/salgsvilkar](https://studentsamfunnet.no/salgsvilkar) | Sist oppdatert: 5. juli 2026
