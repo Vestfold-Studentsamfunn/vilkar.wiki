@@ -14,7 +14,7 @@ Kun studenter ved følgende utdanningsinstitusjoner har rett til å tegne fullve
 * Fagskolen Vestfold og Telemark
 * Politihøgskolen i Stavern
 
-Personer som ikke er studenter ved en av de ovennevnte utdanningsinstitusjonene kan tegne støttemedlemskap, dette gir ikke stemmerett på generalforsamlingen.
+Personer som ikke er student ved en av de ovennevnte utdanningsinstitusjonene kan tegne støttemedlemskap, dette gir alle fordeler utenom stemmerett på generalforsamlingen.
 
 Ved innmelding aksepteres Selgers [salgsvilkår](https://studentsamfunnet.no/vilkar/) og [personvernpolicy](https://studentsamfunnet.no/personvern/).
 
@@ -23,7 +23,7 @@ Skulle enkelte bestemmelser i disse vilkårene være i strid med ufravikelig lov
 ## 3. Varighet og Priser
 Medlemskap kan kjøpes for inneværende semester eller inneværende studieår, for hvilke priser, periode og varighet spesifiseres ved salg. Medlemskap for høstsemesteret varer f.o.m. 1. juli t.o.m. 31. desember, og medlemskap for vårsemesteret varer f.o.m. 1. januar t.o.m. 30. juni. Gjeldende priser for medlemskap settes årlig av generalforsamlingen og selger forbeholder seg retten til å justere priser årlig eller ved behov etter generalforsamlingens vedtak.
 
-Ved kjøp av medlemskap samtykker Kjøper til at levering av medlemsfordelene starter umiddelbart etter betaling. Kjøper erkjenner samtidig at angreretten bortfaller når levering starter, jf. angrerettloven § 22 bokstav n.
+Ved kjøp av medlemskap samtykker Kjøper til at levering av medlemsfordelene starter umiddelbart etter betaling. Kjøper erkjenner samtidig at det ikke gis angrerett på kjøp av medlemskap.
 
 ## 4. Medlemsfordeler
 Medlemsfordeler fastsettes og kan endres løpende av Selger. Selger kan foreta mindre endringer av medlemsfordeler under medlemsperioden som trer i kraft umiddelbart. Vesentlige endringer trer først i kraft ved overgang til neste medlemsperiode. Oversikt over gjeldende fordeler publiseres på Selgers [nettside](https://studentsamfunnet.no/). Medlemsfordeler er ikke gyldig før betaling er mottatt og bekreftet av Selger.
@@ -56,4 +56,4 @@ Klager rettes til Selger innen rimelig tid, og hovedsakelig innen 30 dager fra f
 
 Avtalen er underlagt norsk lov. Vestfold tingrett vedtas som rett verneting i alle saker.
 
-URL: [studentsamfunnet.no/medlemsvilkar](https://studentsamfunnet.no/medlemsvilkar) | Sist oppdatert: 21. juni 2026
+URL: [studentsamfunnet.no/medlemsvilkar](https://studentsamfunnet.no/medlemsvilkar) | Sist oppdatert: 28. juli 2026
