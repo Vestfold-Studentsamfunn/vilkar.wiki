@@ -48,7 +48,7 @@ Medlemsfordeler som beskrevet ved salg gjelder personlig for medlemmet og kan ik
 Ved kjøp med medlemsfordeler (f.eks. kjøp av billetter) regnes varen/tjenesten som ugyldig dersom Kjøper/Deltaker ikke er medlem eller ikke kan fremvise medlemsbevis og [gyldig legitimasjon](https://studentsamfunnet.no/legitimasjon/) ved kontroll, og Kjøper/Deltaker kan nektes varen/tjenesten uten refusjon. Ved kjøp av billetter med medlemsrabatt må Deltaker være medlem for at billetten skal være gyldig, og ved kjøp av flere billetter må derfor Deltaker på hver billett med medlemsrabatt være medlem for at billetten skal være gyldig. Alternativt kan Selger kreve betaling for mellomlegget mellom medlemspris og ordinær pris på stedet for at Kjøper/Deltaker skal få varen/tjenesten, men det er opp til Selger om dette tilbys Kjøper/Deltaker som et alternativ.
 
 ### 5.3 Angrerett
-Ved kjøp av medlemskap samtykker Kjøper til at levering av medlemsfordelene starter umiddelbart etter betaling. Kjøper erkjenner samtidig at angreretten bortfaller når levering starter, jf. [angrerettloven § 22 bokstav n.](https://lovdata.no/dokument/NL/lov/2014-06-20-27/KAPITTEL_6#shareModal)
+Ved kjøp av medlemskap samtykker Kjøper til at levering av medlemsfordelene starter umiddelbart etter betaling. Kjøper erkjenner samtidig at det ikke gis angrerett på kjøp av medlemskap.
 
 ## 6. Billettkjøp
 ### 6.1 Angrerett
