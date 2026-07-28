@@ -1,7 +1,7 @@
 # Salgsvilkår for Vestfold Studentsamfunn
 
 ## 1. Avtalen
-Avtalen består av disse salgsbetingelsene, opplysninger gitt i bestillingsløsningen, eventuelle særskilt avtalte vilkår, samt andre vilkår kjøperen har samtykket til. Ved eventuell motstrid har særskilt avtalte vilkår forrang fremfor disse salgsbetingelsene, som igjen har forrang fremfor andre vilkår kjøperen har samtykket til.
+Avtalen består av disse salgsbetingelsene, opplysninger gitt i bestillingsløsningen, eventuelle særskilt avtalte vilkår, samt andre vilkår kjøperen har samtykket til. Ved eventuell motstrid har særskilt avtalte vilkår forrang fremfor disse salgsbetingelsene, som igjen har forrang fremfor andre vilkår kjøperen har samtykket til. Bruk av Selgers nettside og digitale tjenester er underlagt Selgers Tjenestevilkår.
 
 Avtalen vil i tillegg bli utfylt av relevante lovbestemmelser. Skulle enkelte bestemmelser i avtalen være i strid med ufravikelig lovgivning, viker disse for den aktuelle loven. Dette berører ikke gyldigheten av avtalens øvrige vilkår.
 
@@ -18,6 +18,8 @@ Leietaker er den personen eller virksomheten som leier Studenthuset til et beste
 Avtalen er bindende for begge parter når Kjøper har sendt sin bestilling til Selger.
 
 Avtalen er likevel ikke bindende hvis det har forekommet skrive- eller tastefeil i tilbudet fra Selgeren i bestillingsløsningen i nettbutikken eller i kjøperens bestilling, og den annen part innså eller burde ha innsett at det forelå en slik feil.
+
+Kjøper plikter å oppgi sann og riktig informasjon ved registrering og kjøp (f.eks. personinformasjon, kontaktopplysninger, betalings- og leveringsadresse, osv.), samt å holde denne oppdatert. Dersom Kjøper oppgir feil informasjon kan dette føre til at produkter/tjenester ikke kan leveres uten at dette gir rett på refusjon.
 
 ## 4. Betalingen
 ### 4.1 Betaling
