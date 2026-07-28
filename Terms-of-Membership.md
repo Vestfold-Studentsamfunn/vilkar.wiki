@@ -16,12 +16,14 @@ Kun studenter ved følgende utdanningsinstitusjoner har rett til å tegne fullve
 
 Personer som ikke er student ved en av de ovennevnte utdanningsinstitusjonene kan tegne støttemedlemskap, dette gir alle fordeler utenom stemmerett på generalforsamlingen.
 
-Ved innmelding aksepteres Selgers [salgsvilkår](https://studentsamfunnet.no/vilkar/) og [personvernpolicy](https://studentsamfunnet.no/personvern/).
+Ved innmelding aksepteres Selgers tjenestevilkår, [salgsvilkår](https://studentsamfunnet.no/vilkar/) og [personvernpolicy](https://studentsamfunnet.no/personvern/).
+
+Kjøper plikter å oppgi sann og riktig personinformasjon ved registrering og kjøp av medlemskap, samt å holde denne oppdatert. Dersom Kjøper oppgir feil informasjon kan dette føre til at medlemskapet ikke er gyldig uten at dette gir rett på refusjon.
 
 Skulle enkelte bestemmelser i disse vilkårene være i strid med ufravikelig lovgivning, viker disse for den aktuelle loven. Dette berører ikke gyldigheten av de øvrige vilkårene.
 
 ## 3. Varighet og Priser
-Medlemskap kan kjøpes for inneværende semester eller inneværende studieår, for hvilke priser, periode og varighet spesifiseres ved salg. Medlemskap for høstsemesteret varer f.o.m. 1. juli t.o.m. 31. desember, og medlemskap for vårsemesteret varer f.o.m. 1. januar t.o.m. 30. juni. Gjeldende priser for medlemskap settes årlig av generalforsamlingen og selger forbeholder seg retten til å justere priser årlig eller ved behov etter generalforsamlingens vedtak.
+Medlemskap kan kjøpes for inneværende semester eller inneværende studieår, for hvilke priser, periode og varighet spesifiseres ved salg. Et semester tilsvarer en medlemsperiode. Medlemskap for høstsemesteret varer f.o.m. 1. juli t.o.m. 31. desember, og medlemskap for vårsemesteret varer f.o.m. 1. januar t.o.m. 30. juni. Gjeldende priser for medlemskap settes årlig av generalforsamlingen og selger forbeholder seg retten til å justere priser årlig eller ved behov etter generalforsamlingens vedtak.
 
 Ved kjøp av medlemskap samtykker Kjøper til at levering av medlemsfordelene starter umiddelbart etter betaling. Kjøper erkjenner samtidig at det ikke gis angrerett på kjøp av medlemskap.
 
