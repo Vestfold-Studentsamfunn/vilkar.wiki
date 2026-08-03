@@ -16,7 +16,7 @@ Det er ikke tillatt å bruke nettsiden til ulovlige formål, spre skadelig progr
 Alt innhold på dette nettstedet, inkludert tekst, grafikk, logoer, bilder, videoklipp og programvare, tilhører Vestfold Studentsamfunn eller våre lisensgivere, og er beskyttet av opphavsrett og andre immaterielle rettigheter. Du har ikke rett til å kopiere, distribuere eller videreutvikle innholdet uten skriftlig samtykke fra oss.
 
 ## 4. Markedsføring
-Ved å opprette en konto samtykker du til å motta markedsføring fra oss, dette består hovedsaklig av noen få e-poster i året med informasjon om våre arrangementer, dine fordeler, m.m. Du kan når som helst reservere deg mot markedsføring ved å trekke tilbake samtykke gjennom dashboardet. Du vil uansett motta praktisk informasjon knyttet til ditt medlemskap og din brukerkonto, blant annet hendelser knyttet til din konto, informasjon om ditt medlemskap samt fornyelse av medlemskap, endringer av våre vilkår, m.m.
+Ved å opprette en konto samtykker du til å motta markedsføring fra oss, dette består hovedsaklig av noen få e-poster i året med informasjon om våre arrangementer, dine fordeler, m.m. Du kan når som helst reservere deg mot markedsføring ved å trekke tilbake samtykke gjennom dashboardet. Du vil uansett motta praktisk informasjon knyttet til ditt medlemskap og din brukerkonto, blant annet hendelser knyttet til din konto, informasjon om ditt medlemskap, fornyelse av medlemskap, endring av våre vilkår, m.m.
 
 ## 5. Øvrige vilkår
 Kjøp av produkter/tjenester, m.m. er underlagt våre [salgsvilkår](https://studentsamfunnet.no/salgsvilkar/). Medlemskap er i tillegg underlagt våre [medlemsvilkår](https://studentsamfunnet.no/medlemsvilkar/).
