@@ -86,7 +86,7 @@ På alle arrangementer hvor Selger er forpliktet til å håndheve relevante love
 Kjøper og/eller Deltaker kan holdes erstatningsansvarlig etter alminnelige erstatningsrettslige prinsipper i norsk rett, inkludert men ikke begrenset til for tapte billettinntekter, skader på eiendom, og dokumenterte utgifter. Kjøper er solidarisk ansvarlig for en Deltaker de har kjøpt billett til, både for brudd på disse vilkårene og skade påført av Deltaker.
 
 ### 6.11 Avgift ved frafall
-Kjøper kan ved frafall fra enkelte arrangementer hvor dette er opplyst ved påmelding faktureres en avgift for frafall dersom frafall ikke meldes Selger senest 48 timer før arrangementet, enten gjennom billettplattformen eller på e-post til [post@studentsamfunnet.no](mailto:post@studentsamfunnet.no). Dette gjelder likevel ikke dersom frafall skyldes dokumenterte særlige forhold utenfor Kjøpers/Deltakers kontroll (f.eks. sykdom med legeerklæring), men Kjøper må i så fall kontakte Selger uten ugrunnet opphold på e-post til [post@studentsamfunnet.no](mailto:post@studentsamfunnet.no) med en begrunnelse og dokumentasjon.
+Kjøper kan ved frafall fra enkelte arrangementer hvor dette er opplyst ved påmelding faktureres en avgift for frafall ("noshow-avgift") dersom frafall ikke meldes Selger senest 48 timer før arrangementet, enten gjennom billettplattformen eller på e-post til [post@studentsamfunnet.no](mailto:post@studentsamfunnet.no). Dette gjelder likevel ikke dersom frafall skyldes dokumenterte særlige forhold utenfor Kjøpers/Deltakers kontroll (f.eks. sykdom med legeerklæring), men Kjøper må i så fall kontakte Selger uten ugrunnet opphold på e-post til [post@studentsamfunnet.no](mailto:post@studentsamfunnet.no) med en begrunnelse og dokumentasjon.
 
 ## 7. Varekjøp
 ### 7.1 Nettsalg av fysiske varer
@@ -123,7 +123,7 @@ Utleier kan pålegge Leietaker å ha vakthold under arrangementer, og bestemme o
 ## 9. Fakturabetaling
 Ved betaling med faktura sendes en faktura til Kunden fra Selgers fakturasystem. Standard betalingsvilkår er 14 dager netto for privatpersoner og 30 dager netto for virksomheter, med mindre annet er avtalt. Metode for utsending av faktura baseres på Kjøpers valg ved bestilling (dersom valg er tilgjengelig) og mulige fakturametoder. Selger kan sende faktura på en annen enn valgt måte dersom valgt måte ikke er mulig.
 
-Ved forsinket betaling kan det påløpe gebyrer, renter, standardkompensasjon (gjelder kun virksomheter) og kostnader i henhold til inkassoloven og forsinkelsesrenteloven. Ubetalte krav kan inndrives gjennom inkasso eller egeninkasso. Kjøper samtykker til å motta digitale betalingspåminnelser og purringer per e-post. Dersom Selger mangler nødvendige opplysninger for fakturering og/eller inndrivelse samtykker Kjøper til at Selger henter disse fra offentlige registre (f.eks. folkeregisteret).
+Ved forsinket betaling kan det påløpe gebyrer, renter, standardkompensasjon (gjelder kun virksomheter) og øvrige kostnader i henhold til inkassoloven, forsinkelsesrenteloven, tvangsfullbyrdelsesloven og annen lovgivning. Ubetalte krav kan inndrives gjennom inkasso eller egeninkasso. Kjøper samtykker til å motta digitale betalingspåminnelser og purringer per e-post. Dersom Selger mangler eller må bekrefte nødvendige opplysninger for fakturering og/eller inndrivelse samtykker Kjøper til at Selger henter disse fra offentlige registre (f.eks. folkeregisteret).
 
 Selger forbeholder seg retten til å foreta en kredittsjekk av Kjøper før faktura tilbys som betalingsmetode (dersom Kjøper er en privatperson vil dette bli særskilt opplyst ved bestilling). Dersom kredittsjekken gir grunnlag for det, kan fakturabetaling avslås og bestillingen kanselleres. Dersom en faktura forfaller uten betaling, kan Selger foreta en kredittsjekk for å vurdere muligheten for inndrivelse (dette gjelder uavhengig av om Kjøper er en privatperson eller virksomhet).
 
@@ -145,4 +145,4 @@ Partene skal forsøke å løse eventuelle tvister i minnelighet. Dersom dette ik
 
 Avtalen er underlagt norsk lov. Vestfold tingrett vedtas som rett verneting i alle saker.
 
-URL: [studentsamfunnet.no/salgsvilkar](https://studentsamfunnet.no/salgsvilkar) | Sist oppdatert: 5. juli 2026
+URL: [studentsamfunnet.no/salgsvilkar](https://studentsamfunnet.no/salgsvilkar) | Sist oppdatert: 6. august 2026
