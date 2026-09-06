@@ -77,10 +77,10 @@ Dersom det viser seg at Kjøper ikke hadde rett på refusjon kan Selger kreve ti
 
 ## 7. Retningslinjer
 ### 7.1 Falsk søknad
-Falske søknader blir hovedsaklig avslått. Dersom Kjøper har sendt en falsk søknad som har blitt avslått kan Selger kreve et rimelig vederlag som ikke overstiger 200 kroner for å behandle fremtidige søknader, vederlaget refunderes dersom Kjøpers søknad innvilges.
+Falske søknader blir hovedsaklig avslått. Dersom Kjøper har sendt en falsk søknad som har blitt avslått kan Selger kreve et rimelig vederlag som ikke overstiger 200 kroner for å behandle fremtidige søknader, vederlaget refunderes dersom Kjøpers søknad innvilges. På grunn av tidligere falsk søknad kan Selger kreve ytterligere dokumentasjon eller opplysninger ved fremtidige søknader.
 
 ### 7.2 Falsk dokumentasjon
-Søknader med falsk dokumentasjon blir alltid avslått. Dersom Kjøper har sendt en søknad med falsk dokumentasjon som har blitt avslått kan Selger kreve et rimelig vederlag som ikke overstiger 300 kroner for å behandle fremtidige søknader, vederlaget refunderes dersom Kjøpers søknad innvilges. Av grunn til tidligere falsk dokumentasjon kan Selger kreve ytterligere dokumentasjon eller opplysninger ved fremtidige søknader.
+Søknader med falsk dokumentasjon blir alltid avslått. Dersom Kjøper har sendt en søknad med falsk dokumentasjon som har blitt avslått kan Selger kreve et rimelig vederlag som ikke overstiger 300 kroner for å behandle fremtidige søknader, vederlaget refunderes dersom Kjøpers søknad innvilges. På grunn av tidligere falsk dokumentasjon kan Selger kreve ytterligere dokumentasjon eller opplysninger ved fremtidige søknader. **Forfalskning av dokumenter i strid med straffeloven vil bli anmeldt til politiet.**
 
 ### 7.3 Vesentlig mislighold
 Ved Kjøpers vesentlige mislighold av denne avtalen, eller forsøk av større karakter eller omfang på å kreve uberettiget refusjon eller fremme falsk søknad/dokumentasjon kan Selger beslutte at avbestillingsgarantien faller bort uten refusjon av vederlaget for avbestillingsgarantien. 
