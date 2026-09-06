@@ -21,7 +21,7 @@ Kjøper og innehaver av billett som har kjøpt og innehar gyldig avbestillingsga
 Rett på refusjon av hele påmeldingsavgiften¹ inntil 14 hele døgn før arrangementets offisielle starttidspunkt uten krav om begrunnelse. For avbestilling mellom 7 og 14 hele døgn før arrangementets offisielle starttidspunkt refunderes 50% av påmeldingsavgiften¹ uten krav om begrunnelse.
 
 ### 3.2 Sykdom eller dødsfall i nær familie
-Ved sykdom eller dødsfall i nær familie refunderes påmeldingsavgiften¹ i sin helhet så lenge søknad med gyldig dokumentasjon sendes til selger innen 5 dager etter arrangementet startet. For sykdom er gyldig dokumentasjon legeattest² som er personlig for deltaker, datert til perioden der arrangementet foregår, og inneholde en vurdering fra legen om at helsetilstanden til deltaker er slik at vedkommende ikke har mulighet til å delta på arrangementet. For dødsfall i nær familie er gyldig dokumentasjon en bekreftelse fra begravelsesbyrå/prest/menighetskontor³ eller legeattest². For både sykdom og dødsfall i nær familie må det i tillegg avgis en egenerklæring som bekrefter forholdene, og gir supplerende opplysninger om utsteder av legeattesten/bekreftelsen. Selger forbeholder seg retten til å kontrollere og etterprøve all dokumentasjon ved mistanke om falske opplysninger.
+Ved (a) sykdom (personlig for deltaker) eller (b) dødsfall i nær familie refunderes påmeldingsavgiften¹ i sin helhet så lenge søknad med gyldig dokumentasjon sendes til selger innen 5 dager etter arrangementet startet. For (a) sykdom er gyldig dokumentasjon legeattest² som er personlig for deltaker, datert til perioden der arrangementet foregår, og inneholde en vurdering fra legen om at helsetilstanden til deltaker er slik at vedkommende ikke har mulighet til å delta på arrangementet. For (b) dødsfall i nær familie er gyldig dokumentasjon en bekreftelse fra begravelsesbyrå/prest/menighetskontor³ eller legeattest². For både (a) sykdom og (b) dødsfall i nær familie må det i tillegg avgis en egenerklæring som bekrefter forholdene, og gir supplerende opplysninger om utsteder av legeattesten/bekreftelsen. Selger forbeholder seg retten til å kontrollere og etterprøve all dokumentasjon ved mistanke om falske opplysninger.
 
 ### 3.3 Begrensninger og bortfall
 Retten til refusjon faller helt bort på det tidspunktet billetten blir brukt på arrangementet den gjelder for, det samme gjelder krav om refusjon som allerede har blitt sendt til Selger. Dersom Kjøper har fått refundert en billett som senere benyttes på et arrangement kan Kjøper kreve tilbake vederlaget for billetten.
@@ -43,7 +43,7 @@ Søknad om refusjon etter kapittel 3 fremmes gjennom Kjøpers plattform for bill
 Søknad om refusjon etter pkt. 3.1 behandles hovedsaklig maskinelt. Søknad om refusjon etter pkt 3.2 behandles fortløpende av en saksbehandler hos Selger. Refusjon gis på det tidspunktet søknaden er ferdig behandles og godkjent.
 
 ### 4.3 Egenerklæring
-Ved søknad om refusjon på grunn av sykdom eller dødsfall i nær familie må Kjøper/Deltaker avgi egenerklæring som beskriver forholdene, samt bekrefte på ære og samvittighet at de har rett på refusjon etter disse vilkårene. 
+Ved søknad om refusjon på grunn av (a) sykdom eller (b) dødsfall i nær familie må Kjøper/Deltaker avgi egenerklæring som beskriver forholdene, samt bekrefte på ære og samvittighet at de har rett på refusjon etter disse vilkårene. 
 
 ### 4.4 Identitetskontroll
 Ved søknad om refusjon kan Selger gjennomføre identitetskontroll av Kjøper og Deltaker for å forsikre at refusjon skjer til rett person, at dokumentasjonen gjelder for rett person, eller andre hensyn Selger har interesse i å få bekreftet.
@@ -52,7 +52,8 @@ Ved søknad om refusjon kan Selger gjennomføre identitetskontroll av Kjøper og
 Kjøper har rett til å klage på avslag og sanksjoner. Klage fremmes gjennom plattformen for salg av billetter og behandles av et utvalg oppnevnt av Selger.
 
 ### 4.6 Personvern
-Sensitive opplysninger krypteres, behandles i tråd med vår personvernpolicy og slettes etter at saken er behandlet.
+Sensitive opplysninger krypteres, behandles i tråd med vår personvernpolicy og slettes etter at saken er behandlet.Sensitive opplysninger krypteres, behandles i tråd med vår personvernpolicy og slettes etter at saken er behandlet.
+
 
 ## 5. Etterkontroll
 ### 5.1 Gjennomføring av etterkontroll
@@ -71,7 +72,7 @@ Dersom det viser seg at Kjøper ikke hadde rett på refusjon kan Selger kreve ti
 ### 6.3 Bekreftelse fra begravelsesbyrå/prest/menighetskontor
 ³Bekreftelse fra begravelsesbyrå/prest/menighetskontor må være signert, angi hvem som gis bekreftelsen (Deltaker), hvem som utsteder bekreftelsen (inkludert stillingstittel), hvem de opptrer på vegne av (navn på begravelsesbyrå/kirke/menighetskontor), hvem den utstedes til, navn på den avdøde og den avdødes relasjon til deltaker. Bekreftelsen må være på norsk, svensk, dansk eller engelsk. For bekreftelse utstedt av begravelsesbyrå/prest/menighetskontor utenfor Norge, Sverige eller Danmark må bekreftelsen være notarisert. Ved behov for notarisering kan en midlertidig søknad med bekreftelse sendes innen fristen, og suppleres innen 3 måneder med nødvendig bekreftelse. Selger forbeholder seg retten til å etterprøve dokumentasjonens ekthet, samt å kreve ytterligere bekreftelse dersom selger er i tvil på om dokumentasjonen er ekte og riktig (dette kan inkludere men er ikke begrenset til apostile / legalisering av dokumentasjon, dokumentasjon på at utsteder av dokumentasjonen tilfredsstiller selgers vilkår for å utstede dokumentasjonen, m.m.).
 
-## 7. Retningslinher
+## 7. Retningslinjer
 ### 7.1 Falsk søknad
 Falske søknader blir hovedsaklig avslått. Dersom Kjøper har sendt en falsk søknad som har blitt avslått kan Selger kreve et rimelig vederlag som ikke overstiger 200 kroner for å behandle fremtidige søknader, vederlaget refunderes dersom Kjøpers søknad innvilges.
 
