@@ -51,7 +51,7 @@ Ved kjøp med medlemsfordeler (f.eks. kjøp av billetter) regnes varen/tjenesten
 Ved kjøp av medlemskap samtykker Kjøper til at levering av medlemsfordelene starter umiddelbart etter betaling. Kjøper erkjenner samtidig at det ikke gis angrerett på kjøp av medlemskap.
 
 ## 6. Billettkjøp
-Kjøp av medlemskap er underlagt Selgers [Billettvilkår](https://studentsamfunnet.no/medlemsvilkar/). Dersom du kjøper billetter hos Selger aksepterer du samtidig Selgers [Billettvilkår](https://studentsamfunnet.no/billettvilkar/).
+Kjøp av billetter er underlagt Selgers [Billettvilkår](https://studentsamfunnet.no/medlemsvilkar/). Dersom du kjøper billetter hos Selger aksepterer du samtidig Selgers [Billettvilkår](https://studentsamfunnet.no/billettvilkar/).
 
 ### 6.1 Billett
 Billetten er gyldig for å gi en person adgang til arrangementet som er oppgitt ved bestilling mot at billetten fremvises Selger. Kjøper/Deltaker er selv ansvarlig for at ingen andre får tilgang til eller benytter billetten, og kan ikke bruke en billett som er brukt av en annen person. Selger kan kreve [gyldig legitimasjon](https://studentsamfunnet.no/legitimasjon/) i tillegg til billetten.
