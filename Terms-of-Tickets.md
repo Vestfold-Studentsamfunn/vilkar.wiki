@@ -9,7 +9,7 @@ Deltaker er den personen som billetten tilhører (som har sitt navn på billette
 
 ## 2. Billetter
 ### 2.1 Vilkår
-Kjøp av billetter er underlagt disse vilkårene, selgers [salgsvilkår](https://studentsamfunnet.no/salgsvilkar/) og øvrige vilkår for kjøp, tjenester, m.m. 
+Kjøp av billetter er underlagt disse vilkårene, selgers [salgsvilkår](https://studentsamfunnet.no/salgsvilkar/) og øvrige vilkår kjøper samtykker til. 
 
 ### 2.2 Medlemsfordeler
 Selger kan tilby billetter med medlemsfordeler, til medlemspris, osv. Slike billetter er kun gyldige for Deltakere som er aktivt medlem hos Selger på både kjøps- og arrangementtidspunktet jf. Selgers [medlemsvilkår](https://studentsamfunnet.no/medlemsvilkar/), og Deltakere som ikke er aktivt medlem kan kan nektes å bruke billetten uten refusjon. Alternativt kan Selger kreve betaling for mellomlegget mellom medlemspris og ordinær pris på stedet for at Deltaker skal få benytte billetten, men det er opp til Selger om dette tilbys som et alternativ.
