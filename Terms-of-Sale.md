@@ -119,4 +119,4 @@ Partene skal forsøke å løse eventuelle tvister i minnelighet. Dersom dette ik
 
 Avtalen er underlagt norsk lov. Vestfold tingrett vedtas som rett verneting i alle saker.
 
-URL: [studentsamfunnet.no/salgsvilkar](https://studentsamfunnet.no/salgsvilkar) | Sist oppdatert: 6. august 2026
+URL: [studentsamfunnet.no/salgsvilkar](https://studentsamfunnet.no/salgsvilkar) | Sist oppdatert: 10. september 2026
