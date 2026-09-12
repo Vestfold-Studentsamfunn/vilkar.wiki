@@ -1,9 +1,9 @@
-# WORK IN PROGRESS - NOT IN EFFECT
-
 # Vilkår for avbestillingsgaranti for billettkjøp
 
 ## 1. Avtalen
 Avtalen gjelder ved kjøp av utvidet avbestillingsgaranti for billett(er) kjøpt hos Selger. Utvidet avbestillingsgaranti gir begrenset rett til avbestilling og refusjon av billetter kjøpt hos Selger, samt begrenset rett til refusjon ved sykdom eller andre tungtveiene grunner som er beskrevet i disse vilkårene. Alle rettighetene i disse vilkårene forutsetter at Kjøper har kjøpt og innehar gyldig avbestillingsgaranti.
+
+Kjøp er i tillegg underlagt Selgers [Salgsvilkår](https://studentsamfunnet.no/salgsvilkar) og [Salgsvilkår](https://studentsamfunnet.no/billettvilkar) samt øvrige vilkår Kjøper samtykker til ved kjøp.
 
 Avtalen vil i tillegg bli utfylt av relevante lovbestemmelser. Skulle enkelte bestemmelser i avtalen være i strid med ufravikelig lovgivning, viker disse for den aktuelle loven. Dette berører ikke gyldigheten av avtalens øvrige vilkår.
 
@@ -96,6 +96,6 @@ Klager rettes til Selger innen rimelig tid, og hovedsakelig innen 30 dager fra f
 
 Partene skal forsøke å løse eventuelle tvister i minnelighet. Dersom dette ikke lykkes, kan Kjøper ta kontakt med Forbrukertilsynet for mekling. Forbrukertilsynet er tilgjengelig på telefon 23 40 06 00 eller [www.forbrukertilsynet.no](https://www.forbrukertilsynet.no/). Europa-Kommisjonens klageportal kan også brukes hvis du ønsker å inngi en klage. Det er særlig relevant, hvis du er forbruker bosatt i et annet EU-land.
 
-Avtalen er underlagt norsk lov. Vestfold tingrett vedtas som rett verneting i alle saker.
+Avtalen er underlagt norsk lov. Vestfold tingrett vedtas som rett verneting i alle saker. Forbrukere kan ha rett til å velge verneting jf. tvisteloven § 4-5 (7).
 
-Sist oppdatert: 6. september 2026
+Sist oppdatert: 12. september 2026
