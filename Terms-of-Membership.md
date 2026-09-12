@@ -56,6 +56,6 @@ Selger kan til enhver endre disse vilkårene, og endringer trer i kraft 30 dager
 ## 10. Konfliktløsning
 Klager rettes til Selger innen rimelig tid, og hovedsakelig innen 30 dager fra forholdet ble kjent for Kjøper. Klager kan sendes på e-post til [arbeidsutvalget@studentsamfunnet.no](mailto:arbeidsutvalget@studentsamfunnet.no).
 
-Avtalen er underlagt norsk lov. Vestfold tingrett vedtas som rett verneting i alle saker.
+Avtalen er underlagt norsk lov. Vestfold tingrett vedtas som rett verneting i alle saker. Forbrukere kan ha rett til å velge verneting jf. tvisteloven § 4-5 (7).
 
-URL: [studentsamfunnet.no/medlemsvilkar](https://studentsamfunnet.no/medlemsvilkar) | Sist oppdatert: 28. juli 2026
+URL: [studentsamfunnet.no/medlemsvilkar](https://studentsamfunnet.no/medlemsvilkar) | Sist oppdatert: 12. september 2026
