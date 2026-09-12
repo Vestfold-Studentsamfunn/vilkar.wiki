@@ -35,6 +35,9 @@ Refusjon skjer til den betalingsmetoden Kjøper brukte til å kjøpe billetten. 
 ### 3.6 Angrerett
 Ved kjøp av avbestillingsgaranti samtykker Kjøper til at levering starter umiddelbart etter betaling. Kjøper erkjenner samtidig at det ikke gis angrerett på kjøp av avbestillingsgaranti.
 
+### 3.7 Opplysningsplikt
+Kjøper plikter å gi opplysninger om seg selv, Deltaker(e), og øvrige opplysninger nødvendig for avtalen, behandling av søknader, i medhold av disse vilkårene, m.m. Kjøper plikter samtidig å tilse at disse opplysningene er sanne, og kan miste retten til å fastholde avtalen dersom den uaktsomt eller forsettelig fremsetter falske eller mangelfulle opplysninger.
+
 ## 4. Søknad
 ### 4.1 Søknad om refusjon
 Søknad om refusjon etter kapittel 3 fremmes gjennom Kjøpers plattform for billettsalg gjennom eget skjema. Kjøper må være innlogget på samme konto som ble brukt for å kjøpe billetten for å sende søknad om refusjon. Søknad etter pkt. 3.1 fremmes innenfor tidsrammen Kjøper har rett på refusjon. Søknad etter pkt. 3.2 fremmes innen 5 dager etter arrangementet startet.
@@ -82,10 +85,13 @@ Falske søknader blir hovedsaklig avslått. Dersom Kjøper har sendt en falsk s�
 ### 7.2 Falsk dokumentasjon
 Søknader med falsk dokumentasjon blir alltid avslått. Dersom Kjøper har sendt en søknad med falsk dokumentasjon som har blitt avslått kan Selger kreve et rimelig vederlag som ikke overstiger 300 kroner for å behandle fremtidige søknader, vederlaget refunderes dersom Kjøpers søknad innvilges. På grunn av tidligere falsk dokumentasjon kan Selger kreve ytterligere dokumentasjon eller opplysninger ved fremtidige søknader. **Forfalskning av dokumenter i strid med straffeloven vil bli anmeldt til politiet.**
 
-### 7.3 Vesentlig mislighold
+### 7.3 Falske opplysninger
+Dersom Kjøper har oppgitt falske opplysninger til Selger (f.eks. ved kjøp av billetter eller søknad om refusjon) kan Selger så langt dette virker rimelig sette til side hele eller deler av avtalen uten refusjon. 
+
+### 7.4 Vesentlig mislighold
 Ved Kjøpers vesentlige mislighold av denne avtalen, eller forsøk av større karakter eller omfang på å kreve uberettiget refusjon eller fremme falsk søknad/dokumentasjon kan Selger beslutte at avbestillingsgarantien faller bort uten refusjon av vederlaget for avbestillingsgarantien. 
 
-### 7.4 Ansvar
+### 7.5 Ansvar
 Kjøper er ansvarlig for at andre personer ikke får tilgang til deres brukerkonto i systemet for billettsalg, deres e-postadresse, og andre kommunikasjonsmetoder de har oppgitt til Selger. Kjøper er ansvarlig dersom andre får tilgang til disse og benytter de på en måte som er til skade for Kjøper og/eller Selger.
 
 ## 8. Endring
