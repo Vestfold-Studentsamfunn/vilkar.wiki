@@ -32,11 +32,14 @@ For festivalbilletter er _arrangementets offisielle starttidspunkt_ det tidspunk
 ### 3.5 Refusjon
 Refusjon skjer til den betalingsmetoden Kjøper brukte til å kjøpe billetten. Dersom det av tekniske eller juridiske årsaker ikke er mulig å gjennomføre refusjon på denne måten skjer refusjon ved bankoverføring til et kontonummer oppgitt av Kjøper.
 
-### 3.6 Angrerett
+### 3.6 Avgift ved frafall
+Dersom Kjøper fremsetter gyldig avmelding etter pkt. 3.1 sin korteste frist (3 dager) eller gyldig dokumentasjon og søknad etter pkt. 3.2 og det er avtalt en avgift ved frafall fritas Kjøper fra å betale avgift ved frafall. 
+
+### 3.7 Angrerett
 Ved kjøp av avbestillingsgaranti samtykker Kjøper til at levering starter umiddelbart etter betaling. Kjøper erkjenner samtidig at det ikke gis angrerett på kjøp av avbestillingsgaranti.
 
-### 3.7 Opplysningsplikt
-Kjøper plikter å gi opplysninger om seg selv, Deltaker(e), og øvrige opplysninger nødvendig for avtalen, behandling av søknader, i medhold av disse vilkårene, m.m. Kjøper plikter samtidig å tilse at disse opplysningene er sanne, og kan miste retten til å fastholde avtalen dersom den uaktsomt eller forsettelig fremsetter falske eller mangelfulle opplysninger.
+### 3.8 Opplysningsplikt
+Kjøper plikter å gi opplysninger om seg selv, Deltaker(e), og øvrige opplysninger nødvendig for avtalen, behandling av søknader, i medhold av disse vilkårene, m.m. Kjøper plikter samtidig å tilse at oppgitte opplysningene er sanne, og kan miste retten til å fastholde avtalen dersom den uaktsomt eller forsettelig fremsetter falske eller mangelfulle opplysninger.
 
 ## 4. Søknad
 ### 4.1 Søknad om refusjon
