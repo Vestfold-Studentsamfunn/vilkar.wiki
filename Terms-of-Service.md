@@ -41,7 +41,7 @@ Vi forbeholder oss retten til å suspendere eller avslutte din tilgang til netts
 ## 11. Konfliktløsning
 Partene skal forsøke å løse eventuelle tvister i minnelighet. Klager rettes til oss innen rimelig tid, og hovedsakelig innen 30 dager fra forholdet ble kjent for deg. Klager kan sendes på e-post til [arbeidsutvalget@studentsamfunnet.no](mailto:arbeidsutvalget@studentsamfunnet.no).
 
-Avtalen er underlagt norsk lov. Vestfold tingrett vedtas som rett verneting i alle saker.
+Avtalen er underlagt norsk lov. Vestfold tingrett vedtas som rett verneting i alle saker. Forbrukere kan ha rett til å velge verneting jf. tvisteloven § 4-5 (7).
 
 ## 12. Kontaktinformasjon
 Har du spørsmål om disse tjenestevilkårene, kan du kontakte oss på:
@@ -52,4 +52,4 @@ Har du spørsmål om disse tjenestevilkårene, kan du kontakte oss på:
 * Forretningsadresse: [Raveien 201, 3184 Borre](https://maps.app.goo.gl/pXKRNwixPrCUQyNa9)
 * Postadresse: Postboks 4, 3199 Borre
 
-Sist oppdatert: 3. august 2026
+Sist oppdatert: 12. september 2026
