@@ -18,10 +18,10 @@ Deltaker er den personen som billetten tilhører (som har sitt navn på billette
 Kjøper og innehaver av billett som har kjøpt og innehar gyldig avbestillingsgaranti har følgende rettigheter.
 
 ### 3.1 Rett til avbestilling
-Rett på refusjon av hele påmeldingsavgiften¹ inntil 14 hele døgn før arrangementets offisielle starttidspunkt uten krav om begrunnelse. For avbestilling mellom 7 og 14 hele døgn før arrangementets offisielle starttidspunkt refunderes 50% av påmeldingsavgiften¹ uten krav om begrunnelse.
+Rett på refusjon av hele påmeldingsavgiften¹ inntil 7 hele døgn før arrangementets offisielle starttidspunkt uten krav om begrunnelse. For avbestilling mellom 3 og 7 hele døgn før arrangementets offisielle starttidspunkt refunderes 50% av påmeldingsavgiften¹ uten krav om begrunnelse.
 
 ### 3.2 Sykdom eller dødsfall i nær familie
-Ved (a) sykdom (personlig for deltaker) eller (b) dødsfall i nær familie refunderes påmeldingsavgiften¹ i sin helhet så lenge søknad med gyldig dokumentasjon sendes til selger innen fem - 5 - dager etter arrangementet startet. For (a) sykdom er gyldig dokumentasjon legeattest² som er personlig for deltaker, datert til perioden der arrangementet foregår, og inneholde en vurdering fra legen om at helsetilstanden til deltaker er slik at vedkommende ikke har mulighet til å delta på arrangementet. For (b) dødsfall i nær familie er gyldig dokumentasjon en bekreftelse fra begravelsesbyrå/prest/menighetskontor³ eller legeattest². For både (a) sykdom og (b) dødsfall i nær familie må det i tillegg avgis en egenerklæring som bekrefter forholdene, og gir supplerende opplysninger om utsteder av legeattesten/bekreftelsen. Selger forbeholder seg retten til å kontrollere og etterprøve all dokumentasjon ved mistanke om falske opplysninger.
+Ved (a) sykdom (personlig for deltaker) eller (b) dødsfall i nær familie refunderes påmeldingsavgiften¹ i sin helhet så lenge søknad med gyldig dokumentasjon sendes til selger innen 5 dager etter arrangementet startet. For (a) sykdom er gyldig dokumentasjon legeattest² som er personlig for deltaker, datert til perioden der arrangementet foregår, og inneholde en vurdering fra legen om at helsetilstanden til deltaker er slik at vedkommende ikke har mulighet til å delta på arrangementet. For (b) dødsfall i nær familie er gyldig dokumentasjon en bekreftelse fra begravelsesbyrå/prest/menighetskontor³ eller legeattest². For både (a) sykdom og (b) dødsfall i nær familie må det i tillegg avgis en egenerklæring som bekrefter forholdene, og gir supplerende opplysninger om utsteder av legeattesten/bekreftelsen. Selger forbeholder seg retten til å kontrollere og etterprøve all dokumentasjon ved mistanke om falske opplysninger.
 
 ### 3.3 Begrensninger og bortfall
 Retten til refusjon faller helt bort på det tidspunktet billetten blir brukt på arrangementet den gjelder for, det samme gjelder krav om refusjon som allerede har blitt sendt til Selger. Dersom Kjøper har fått refundert en billett som senere benyttes på et arrangement kan Kjøper kreve tilbake vederlaget for billetten.
@@ -37,7 +37,7 @@ Ved kjøp av avbestillingsgaranti samtykker Kjøper til at levering starter umid
 
 ## 4. Søknad
 ### 4.1 Søknad om refusjon
-Søknad om refusjon etter kapittel 3 fremmes gjennom Kjøpers plattform for billettsalg gjennom eget skjema. Kjøper må være innlogget på samme konto som ble brukt for å kjøpe billetten for å sende søknad om refusjon. Søknad etter pkt. 3.1 fremmes innenfor tidsrammen Kjøper har rett på refusjon. Søknad etter pkt. 3.2 fremmes innen fem - 5 - dager etter arrangementet startet.
+Søknad om refusjon etter kapittel 3 fremmes gjennom Kjøpers plattform for billettsalg gjennom eget skjema. Kjøper må være innlogget på samme konto som ble brukt for å kjøpe billetten for å sende søknad om refusjon. Søknad etter pkt. 3.1 fremmes innenfor tidsrammen Kjøper har rett på refusjon. Søknad etter pkt. 3.2 fremmes innen 5 dager etter arrangementet startet.
 
 ### 4.2 Behandling av søknad
 Søknad om refusjon etter pkt. 3.1 behandles hovedsaklig maskinelt. Søknad om refusjon etter pkt 3.2 behandles fortløpende av en saksbehandler hos Selger. Refusjon gis på det tidspunktet søknaden er ferdig behandles og godkjent.
@@ -49,7 +49,7 @@ Ved søknad om refusjon på grunn av (a) sykdom eller (b) dødsfall i nær famil
 Ved søknad om refusjon kan Selger gjennomføre identitetskontroll av Kjøper og Deltaker for å forsikre at refusjon skjer til rett person, at dokumentasjonen gjelder for rett person, eller andre hensyn Selger har interesse i å få bekreftet.
 
 ### 4.5 Midlertidig søknad
-Dersom Kjøper venter på tilfredsstillende bekreftet dokumentasjon (f.eks. notarisering) kan Kjøper sende midlertidig søknad om refusjon med dokumentasjon som ikke tilfredsstiller vilkårene. Kjøper har da tre - 3 - måneder på å ettersende tilfredsstillende dokumentasjon. Søknaden behandles og en avgjørelse fattes når tilfredsstillende dokumentasjon har blitt ettersendt. Dersom det går over tre måneder uten at Selger mottar tilfredsstillende dokumentasjon avvises søknaden.
+Dersom Kjøper venter på tilfredsstillende bekreftet dokumentasjon (f.eks. notarisering) kan Kjøper sende midlertidig søknad om refusjon med dokumentasjon som ikke tilfredsstiller vilkårene. Kjøper har da 3 måneder på å ettersende tilfredsstillende dokumentasjon. Søknaden behandles og en avgjørelse fattes når tilfredsstillende dokumentasjon har blitt ettersendt. Dersom det går over tre måneder uten at Selger mottar tilfredsstillende dokumentasjon avvises søknaden.
 
 ### 4.6 Klage
 Kjøper har rett til å klage på avslag og sanksjoner. Klage fremmes gjennom plattformen for salg av billetter og behandles av et utvalg oppnevnt av Selger.
