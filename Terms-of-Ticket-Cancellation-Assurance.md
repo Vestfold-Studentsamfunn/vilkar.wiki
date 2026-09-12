@@ -3,7 +3,7 @@
 ## 1. Avtalen
 Avtalen gjelder ved kjøp av utvidet avbestillingsgaranti for billett(er) kjøpt hos Selger. Utvidet avbestillingsgaranti gir begrenset rett til avbestilling og refusjon av billetter kjøpt hos Selger, samt begrenset rett til refusjon ved sykdom eller andre tungtveiene grunner som er beskrevet i disse vilkårene. Alle rettighetene i disse vilkårene forutsetter at Kjøper har kjøpt og innehar gyldig avbestillingsgaranti.
 
-Kjøp er i tillegg underlagt Selgers [Salgsvilkår](https://studentsamfunnet.no/salgsvilkar) og [Salgsvilkår](https://studentsamfunnet.no/billettvilkar) samt øvrige vilkår Kjøper samtykker til ved kjøp.
+Kjøp er i tillegg underlagt Selgers [Salgsvilkår](https://studentsamfunnet.no/salgsvilkar) og [Billettvilkår](https://studentsamfunnet.no/billettvilkar) samt øvrige vilkår Kjøper samtykker til ved kjøp.
 
 Avtalen vil i tillegg bli utfylt av relevante lovbestemmelser. Skulle enkelte bestemmelser i avtalen være i strid med ufravikelig lovgivning, viker disse for den aktuelle loven. Dette berører ikke gyldigheten av avtalens øvrige vilkår.
 
