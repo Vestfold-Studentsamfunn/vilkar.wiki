@@ -33,7 +33,7 @@ For festivalbilletter er _arrangementets offisielle starttidspunkt_ det tidspunk
 Refusjon skjer til den betalingsmetoden Kjøper brukte til å kjøpe billetten. Dersom det av tekniske eller juridiske årsaker ikke er mulig å gjennomføre refusjon på denne måten skjer refusjon ved bankoverføring til et kontonummer oppgitt av Kjøper.
 
 ### 3.6 Avgift ved frafall
-Dersom Kjøper fremsetter gyldig avmelding etter pkt. 3.1 sin korteste frist (3 dager) eller gyldig dokumentasjon og søknad etter pkt. 3.2 og det er avtalt en avgift ved frafall fritas Kjøper fra å betale avgift ved frafall. 
+Dersom Kjøper fremsetter gyldig avmelding etter pkt. 3.1 sin korteste frist (3 dager) eller gyldig dokumentasjon og søknad etter pkt. 3.2 og det er avtalt en avgift ved frafall (noshow-avgift) fritas Kjøper fra å betale avgift ved frafall. 
 
 ### 3.7 Angrerett
 Ved kjøp av avbestillingsgaranti samtykker Kjøper til at levering starter umiddelbart etter betaling. Kjøper erkjenner samtidig at det ikke gis angrerett på kjøp av avbestillingsgaranti.
