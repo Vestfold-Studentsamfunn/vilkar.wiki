@@ -46,7 +46,7 @@ Søknad om refusjon etter pkt. 3.1 behandles hovedsaklig maskinelt. Søknad om r
 Ved søknad om refusjon på grunn av (a) sykdom eller (b) dødsfall i nær familie må Kjøper/Deltaker avgi egenerklæring som beskriver forholdene, samt bekrefte på ære og samvittighet at de har rett på refusjon etter disse vilkårene. 
 
 ### 4.4 Identitetskontroll
-Ved søknad om refusjon kan Selger gjennomføre identitetskontroll av Kjøper og Deltaker for å forsikre at refusjon skjer til rett person, at dokumentasjonen gjelder for rett person, eller andre hensyn Selger har interesse i å få bekreftet.
+Ved søknad om refusjon kan Selger gjennomføre identitetskontroll av Kjøper og Deltaker for å forsikre at refusjon skjer til rett person, at dokumentasjonen gjelder for rett person, eller andre hensyn Selger har interesse i å få bekreftet. Etter at søknaden har blitt sendt til Selger kan Selger kreve identitetskontroll før søknaden behandles eller refusjon utbetales.
 
 ### 4.5 Midlertidig søknad
 Dersom Kjøper venter på tilfredsstillende bekreftet dokumentasjon (f.eks. notarisering) kan Kjøper sende midlertidig søknad om refusjon med dokumentasjon som ikke tilfredsstiller vilkårene. Kjøper har da 3 måneder på å ettersende tilfredsstillende dokumentasjon. Søknaden behandles og en avgjørelse fattes når tilfredsstillende dokumentasjon har blitt ettersendt. Dersom det går over tre måneder uten at Selger mottar tilfredsstillende dokumentasjon avvises søknaden.
