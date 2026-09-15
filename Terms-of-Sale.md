@@ -39,7 +39,7 @@ Dersom reklamasjonen avgjøres i Selgers favør, og det kan dokumenteres at Kjø
 Dersom reklamasjonen avgjøres i kortholders favør, forbeholder Selger seg likevel retten til å trekke tilbake eller avslutte tilgangen til kjøpte tjenester uten refusjon. Dette gjelder særlig dersom reklamasjonen medfører at Selger ikke lenger har mottatt fullt oppgjør for det aktuelle kjøpet. Tjenester som ikke er betalt i sin helhet anses som ugyldige, og Kjøper kan i slike tilfeller miste tilgang uten rett til videre bruk eller erstatning. Dersom Kjøper har medvirket til, eller kan holdes helt eller delvis ansvarlig for forhold som førte til reklamasjonen – for eksempel ved kredittkortsvindel – kan Kjøper holdes økonomisk ansvarlig for det opprinnelige kjøpsbeløpet samt Selgers dokumenterte kostnader i forbindelse med reklamasjonen.
 
 ## 5. Medlemskap
-Kjøp av medlemskap er underlagt Selgers [Medlemsvilkår](https://studentsamfunnet.no/medlemsvilkar/). Dersom du kjøper medlemskap hos Selger aksepterer du samtidig Selgers [Medlemsvilkår](https://studentsamfunnet.no/medlemsvilkar/).
+**Kjøp av medlemskap er underlagt Selgers [Medlemsvilkår](https://studentsamfunnet.no/medlemsvilkar/). Dersom du kjøper medlemskap hos Selger aksepterer du samtidig Selgers [Medlemsvilkår](https://studentsamfunnet.no/medlemsvilkar/).**
 
 ### 5.1 Personlige fordeler og medlemsbevis
 Medlemsfordeler som beskrevet ved salg gjelder personlig for medlemmet og kan ikke videreformidles. For å benytte medlemsfordeler må medlemmet kunne dokumentere medlemskap med medlemsbevis og [gyldig legitimasjon](https://studentsamfunnet.no/legitimasjon/). Ved kjøp av billetter må Deltaker være medlem for å få medlemsrabatt, uavhengig av hvem som kjøper billetten.
@@ -51,7 +51,7 @@ Ved kjøp med medlemsfordeler (f.eks. kjøp av billetter) regnes varen/tjenesten
 Ved kjøp av medlemskap samtykker Kjøper til at levering av medlemsfordelene starter umiddelbart etter betaling. Kjøper erkjenner samtidig at det ikke gis angrerett på kjøp av medlemskap.
 
 ## 6. Billettkjøp
-Kjøp av billetter er underlagt Selgers [Billettvilkår](https://studentsamfunnet.no/medlemsvilkar/). Dersom du kjøper billetter hos Selger aksepterer du samtidig Selgers [Billettvilkår](https://studentsamfunnet.no/billettvilkar/).
+**Kjøp av billetter er underlagt Selgers [Billettvilkår](https://studentsamfunnet.no/billettvilkar/). Dersom du kjøper billetter hos Selger aksepterer du samtidig Selgers [Billettvilkår](https://studentsamfunnet.no/billettvilkar/).**
 
 ### 6.1 Billett
 Billetten er gyldig for å gi en person adgang til arrangementet som er oppgitt ved bestilling mot at billetten fremvises Selger. Kjøper/Deltaker er selv ansvarlig for at ingen andre får tilgang til eller benytter billetten, og kan ikke bruke en billett som er brukt av en annen person. Selger kan kreve [gyldig legitimasjon](https://studentsamfunnet.no/legitimasjon/) i tillegg til billetten.
@@ -107,7 +107,7 @@ Selger er ikke ansvarlig for manglende oppfyllelse av sine forpliktelser dersom 
 Dersom et arrangement må avlyses som følge av force majeure, har Kjøper rett på refusjon av billettprisen. Refusjon gjelder kun direkte betalte billetter og omfatter ikke indirekte kostnader som reise eller overnatting.
 
 ## 11. Personvern
-Alle avtaler og bruk av tjenester levert av Selger er underlagt Selgers [Personvernpolicy](https://studentsamfunnet.no/personvern/). Ved å akseptere disse vilkårene aksepteres samtidig Selgers [Personvernpolicy](https://studentsamfunnet.no/personvern/).
+**Alle avtaler og bruk av tjenester levert av Selger er underlagt Selgers [Personvernpolicy](https://studentsamfunnet.no/personvern/). Ved å akseptere disse vilkårene aksepteres samtidig Selgers [Personvernpolicy](https://studentsamfunnet.no/personvern/).**
 
 ## 12. Endring
 Selger kan til enhver tid endre disse vilkårene. Kjøper er bundet av de vilkårene som var gjeldende når kjøpet ble gjennomført. Dersom det foreligger et løpende avtaleforhold (f.eks. medlemskap) blir Kjøper likevel bundet av de nye vilkårene 30 dager etter endringen fant sted. Dersom Kjøper sier seg uenig i de oppdaterte vilkårene må Kjøper kontakte Selger innen 30 dager for å avslutte avtaleforholdet, og det gis i så fall ikke refusjon for allerede benyttede tjenester, men fremtidige tjenester kanselleres uten kostnad. Kjøper blir varslet om vesentlige endringer via e-post dersom mulig.
